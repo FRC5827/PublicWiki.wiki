@@ -1,1 +1,7 @@
-Welcome to the PublicWiki wiki!
+Welcome to the Code Purple First Robotics Competition team 5827's knowledge repository.
+
+2024 Robot 'Roothym'
+
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/2024-Roothym.jpg" width="500">
+
+https://www.thebluealliance.com/team/5827
