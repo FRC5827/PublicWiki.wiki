@@ -1,9 +1,13 @@
 ## 2025 FRC Season Engineering Notebook
 
 ### CAD / Design Team
+Lead: Logan Schmidt
 
-### Build Team
+### Build
+Lead: Aimal Samir
 
-### Electronics Team
+### Electronics
+Lead: Matthew Warmington
 
 ### Programming
+Lead: Omkar Page & Jayden Hong
