@@ -14,4 +14,4 @@ interactive and engaging learning environment, allowing students to
 solve real world problems through adaptation and collaboration.
 
 ### Leadership
-<a href="https://ibb.co/qB6ptQD"><img src="https://i.ibb.co/9nPWF5p/Screenshot-2024-12-10-094607.png" alt="Screenshot-2024-12-10-094607" border="0"></a>)
+<a href="https://ibb.co/qB6ptQD"><img src="https://i.ibb.co/9nPWF5p/Screenshot-2024-12-10-094607.png" alt="Screenshot-2024-12-10-094607" border="0"></a>
