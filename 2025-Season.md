@@ -6,13 +6,28 @@
 ### Game Analysis
 
 
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/scoring%20strat%20whiteboard.jpg" width=50% height=50%>
+
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/L4%20pro%20con.jpg" width=20% height=20%>
+
 ### Priority Lists
 
 
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/priority%20want%20vs%20need.jpg" width=20% height=20%>
+
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/updated%20priorities.jpg" width=35% height=35%>
 
 ## Design Process
 
 ### Brainstorming
+
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/Measurements%20scrap.jpg" width=30% height=30%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/algae%20proccesor%20proto.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/possible%20mechanisms.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/blue%20mechanisms.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/coral%20climb%20ppl.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/climb%20pro%20con.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/final%20coral%20climb.jpg" width=50% height=50%>
 
 ### CAD
 
