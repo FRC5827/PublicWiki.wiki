@@ -1,5 +1,20 @@
 # 2025 FRC Season Engineering Notebook
 
+
+##Design Process
+
+Brainstorming
+
+CAD
+
+Prototyping
+
+##Strategy
+
+Game Analysis
+
+Priority Lists
+
 ### Build
 Lead: Aimal Samir
 
