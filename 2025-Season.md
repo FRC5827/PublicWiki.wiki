@@ -1,19 +1,19 @@
 # 2025 FRC Season Engineering Notebook
 
 
-##Design Process
+## Design Process
 
-Brainstorming
+### Brainstorming
 
-CAD
+### CAD
 
-Prototyping
+### Prototyping
 
-##Strategy
+## Strategy
 
-Game Analysis
+### Game Analysis
 
-Priority Lists
+### Priority Lists
 
 ### Build
 Lead: Aimal Samir
@@ -39,5 +39,5 @@ Leads: Omkar Page & Jayden Hong
 Pre-Season:
 Code worked on the website for our club, as well as gave the new members lessons on the basics of both code and the robot code. They issued a main project at the end of the lessons to refine their skills. Code also worked with electronics to update our Swerve-Drives and begin coding practice with "Swerve-Bot"
 
-### Pit Setup
+## Pit Setup
 [Competition Packing Checklist](https://lwsd-my.sharepoint.com/:w:/g/personal/1041960_lwsd_org/EfNNWdEbAIhEpL5eaj6NtxIBc4mn4-3wYfXxxjqrCg3WqA?e=xfTxNp)
