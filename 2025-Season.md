@@ -1,6 +1,15 @@
 # 2025 FRC Season Engineering Notebook
 
 
+## Strategy
+
+### Game Analysis
+
+
+### Priority Lists
+
+![](https://photos.fife.usercontent.google.com/pw/AP1GczOzrZ0QFT071lADuh09N_4D8JHnF7K3hWWatw7164GEKDpQJv_To0SPTQ=w519-h923-s-no-gm?authuser=0)
+
 ## Design Process
 
 ### Brainstorming
@@ -9,11 +18,8 @@
 
 ### Prototyping
 
-## Strategy
 
-### Game Analysis
-
-### Priority Lists
+## Sub-Teams
 
 ### Build
 Lead: Aimal Samir
