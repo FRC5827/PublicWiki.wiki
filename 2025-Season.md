@@ -2,22 +2,81 @@
 
 
 ## Strategy
+Every season during kickoff after the game is revealed the first thing we do as a team is
+gather together to discuss and dissect the game rules. We examine how we are able to
+score points, the fouls and how we might lose points, as well as how to gain ranking
+points and robot design restrictions such as weight and size. We break off into small
+groups to do an in-depth analysis and come back together as a whole team to discuss
+important rules and cover how the game works. Once we feel that we understand those
+topics, we then go into examining what we want to be able to do in the game that will
+make us successful. As we discuss possible strategies and what to focus on during
+matches, we consider what the robot must be able to do in order to accomplish our
+goals. We list our priorities and then rank them on what we deem to be the most
+important to focus on in the designing and construction of our robot.
+
+***
 
 ### Game Analysis
+Directly after the 2025 game was announced, our team gathered as a group and studied the game manual to collectively gain a deep understanding of REEFSCAPE. We then split the student population into 3 main groups discussing:
+* The Algae Game piece
+* The Coral Game piece
+* Defensive Strategies
 
+Based on what they discussed, we decided to focus on scoring the coral game piece, as its:
+* Easy to handle and score
+* Needed for TELEOP
+* Ranking point and scoring bonus during AUTON
+For the algae game piece, students decided to put any algae manipulation onto the "want" list for out robot.
+
+These groups discussed the most efficient and high scoring strategies to determine our main goals for our robot design, further splitting the analysis with the focus of having an outcome of "what not how" when deciding what we want our robot to accomplish in-game. These groups compiled their knowledge of the game manual to determine what we need the robot to do. These groups were then formed to focus on any strategy the team may have missed:
+
+* Defensive Strategies
+* Scoring
+* Ranking points
+
+These breakout sessions and brainstorming led to us creating an abundance of "priority lists" to further solidify our team strategy.
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/scoring%20strat%20whiteboard.jpg" width=50% height=50%>
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/L4%20pro%20con.jpg" width=20% height=20%>
 
-### Priority Lists
 
+***
+
+### Priority Lists
+Our final priority list is the following:
+
+Need: 
+
+* Coral (L1, L2, L3, L4?)  
+* Climb 
+* Ability to remove algae from the reef
+
+Want: 
+
+* To score algae (processor rather than net) 
+
+This led to the creation of a more "in-depth" list of what we need our robot to do by the time we head to competition, especially since we have a week 1 and week 2 competition.
+
+Coral (must have by week 1) 
+
+1. Find (Need: Ground intake or direct from human player station) 
+1. Obtain  
+1. Manipulate (Need: Can’t get stuck, need high margin of error) 
+1. Place (Want: place all 4 levels, fast and reliable. Need: Can place on a level) 
+
+Climb (Want for week 1, must have by week 2) 
+1. Find (High tolerance, take into consideration spinning cages) 
+1. Grab (Quick grab, something to tell the driver if the cage is grabbed) 
+1. “Pull” (naturally fast) 
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/priority%20want%20vs%20need.jpg" width=20% height=20%>
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/updated%20priorities.jpg" width=35% height=35%>
 
+
 ## Design Process
+
 
 ### Brainstorming
 
@@ -29,9 +88,28 @@
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/climb%20pro%20con.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/final%20coral%20climb.jpg" width=50% height=50%>
 
+***
+
+### Design Goals
+Going into the build season and the start of the robot designing process we
+designated some goals to focus on during the process to ensure that our robot
+met the standards we aimed for this season as well as priorities discussed earlier.
+In order to visualize these priorities we created a list with all these goals all with
+equal importance.
+
+* 
+* 
+* 
+* 
+
+
 ### CAD
 
+***
+
 ### Prototyping
+
+***
 
 
 ## Sub-Teams
