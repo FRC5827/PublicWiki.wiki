@@ -3,7 +3,7 @@
 ## Code Purple 2025 REEFSCAPE
 Brought to you by the 2025 CTO Isabella "Bella" Warmington
 
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/CCC00016_Robotics.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/CCC00016_Robotics.jpg" width=75% height=75%>
 
 ## Strategy
 Every season during kickoff after the game is revealed the first thing we do as a team is gather together to discuss and dissect the game rules. We examine how we are able to
