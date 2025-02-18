@@ -6,6 +6,7 @@ _Brought to you by the 2025 Chief Technical Officer Isabella "Bella" Warmington 
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/CCC00016_Robotics.jpg" width=75% height=75%>
 
+
 Code Purple, Team 5827, is a veteran team founded in 2016. Our members and mentors are proud to have participated in FIRST for nine years thus far. Code Purple’s mission is to create a safe space that fosters innovation and creativity in students through STEM education. We strive to provide a place for everybody, regardless of experience. We believe that everyone has a place in STEM as we work to highlight our students’ skill in our interactive and engaging learning environment, allowing students to solve real world problems through adaptation and collaboration.
 
 ## Meet The Robot!
