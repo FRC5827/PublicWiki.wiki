@@ -6,7 +6,7 @@ Brought to you by the 2025 CTO Isabella "Bella" Warmington
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/CCC00016_Robotics.jpg" width=75% height=75%>
 
 ## Meet The Robot!
-Presenting our 2025 bot: Jacques Roo-Steau
+Presenting our 2025 bot: _**Jacques Roo-Steau**_
 
 (INSERT FINAL BOT PIC & CAD)
 
