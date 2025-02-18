@@ -91,7 +91,7 @@ Climb (Want for week 1, must have by week 2)
 
 ***
 
-## Design Goals
+## Design Goals and Design Process
 Going into the build season and the start of the robot designing process we
 designated some goals to focus on during the process to ensure that our robot
 met the standards we aimed for this season as well as priorities discussed earlier.
@@ -143,7 +143,6 @@ The use of Computer-Aided Design (CAD) is a relatively old strategy for our team
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-2.png" width=50% height=50%>
 
 ***
-### Design Process including Brainstorming and Prototyping
 
 ### Brainstorming
 
