@@ -143,6 +143,7 @@ Algae
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Design%20yap.jpg" width=50% height=50%>
 
 ### CAD
+The use of Computer-Aided Design (CAD) is a relatively old strategy for our team, but it has been an integral part of our design process. New members are trained in basic CAD skills during the offseason, and continue learning as the season progresses. We use CAD for preliminary dimension checking, proving concepts, and ensuring that components are precise. Additionally, it allows us to machine parts with less errors and more ease. We also use our CAD models as blueprints for prototypes, to find any interferences in our designs, and to ideate and redesign easier. 
 
 ***
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250114_024010463.jpg" width=50% height=50%>
