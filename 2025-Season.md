@@ -1,6 +1,6 @@
 # Code Purple 2025 REEFSCAPE Engineering Notebook
 
-_Brought to you by the 2025 Chief Technical Officer Isabella "Bella" Warmington._
+_Brought to you by the 2025 Chief Technical Officer Isabella "Bella" Warmington and wonderful technical leads!_
 
 ***
 
