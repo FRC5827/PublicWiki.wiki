@@ -131,6 +131,7 @@ Build worked on building the new swerve modules and completing the blueprints CA
 Post-Season:
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250201_211250397.MP.jpg" width=50% height=50%>
+
 ### CAD / Design Team
 Lead: Logan Schmidt
 
