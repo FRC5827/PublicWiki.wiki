@@ -85,23 +85,6 @@ Climb (Want for week 1, must have by week 2)
 
 ***
 
-## Design Process
-
-***
-
-### Brainstorming
-
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/Measurements%20scrap.jpg" width=30% height=30%>
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/algae%20proccesor%20proto.jpg" width=50% height=50%>
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/possible%20mechanisms.jpg" width=50% height=50%>
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/blue%20mechanisms.jpg" width=50% height=50%>
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/coral%20climb%20ppl.jpg" width=50% height=50%>
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/climb%20pro%20con.jpg" width=50% height=50%>
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/final%20coral%20climb.jpg" width=50% height=50%>
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250110_030953269.jpg" width=50% height=50%>
-
-***
-
 ### Design Goals
 Going into the build season and the start of the robot designing process we
 designated some goals to focus on during the process to ensure that our robot
@@ -146,7 +129,7 @@ Algae
 
 ***
 
-### CAD
+## CAD
 The use of Computer-Aided Design (CAD) is a relatively old strategy for our team, but it has been an integral part of our design process. New members are trained in basic CAD skills during the offseason, and continue learning as the season progresses. We use CAD for preliminary dimension checking, proving concepts, and ensuring that components are precise. Additionally, it allows us to machine parts with less errors and more ease. We also use our CAD models as blueprints for prototypes, to find any interferences in our designs, and to ideate and redesign easier. 
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250114_024010463.jpg" width=50% height=50%>
@@ -154,8 +137,21 @@ The use of Computer-Aided Design (CAD) is a relatively old strategy for our team
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-2.png" width=50% height=50%>
 
 ***
+### Design Process
 
-### Prototyping
+## Brainstorming
+
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/Measurements%20scrap.jpg" width=30% height=30%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/algae%20proccesor%20proto.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/possible%20mechanisms.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/blue%20mechanisms.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/coral%20climb%20ppl.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/climb%20pro%20con.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/final%20coral%20climb.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250110_030953269.jpg" width=50% height=50%>
+
+***
+## Prototyping
 When we set out to prototype our different robot subsystems, we decided to brainstorm ideas for a basic robot while also choosing to follow the RI3D for Reefscape. Drawing inspiration from multiple RI3D groups and team member ideas, we gathered together to discuss which subsystem prototypes RI3D teams used for their robots. We used metrics such as speed (for completing its objective), ease of CAD, build, wiring, coding, and drive, as well as integrability (how easy it is to add to our robot and whether it obstructs other robot subsystems) and adaptability (how easily it can be changed or modified or how it could help with other tasks). After ranking them, we concluded that we would use the star-compliant intake and a conveyor end-effector, also known as Bingus and Sugnib, respectively. Because we chose to follow this ranking process, we streamlined our efforts, saving materials and allowing us to focus on prototypes we believed would succeed. This, in turn, gave us more time to make refinements. Through much trial and error, we were able to refine our CAD models, and our final products became better as a result.
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250114_005343262.jpg" width=50% height=50%>
