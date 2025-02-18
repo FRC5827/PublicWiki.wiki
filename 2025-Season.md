@@ -5,6 +5,12 @@ Brought to you by the 2025 CTO Isabella "Bella" Warmington
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/CCC00016_Robotics.jpg" width=75% height=75%>
 
+## Meet The Robot!
+Presenting our 2025 bot: Jacques Roo-Steau
+
+(INSERT FINAL BOT PIC & CAD)
+
+
 ## Strategy
 Every season during kickoff after the game is revealed the first thing we do as a team is gather together to discuss and dissect the game rules. We examine how we are able to
 score points, the fouls and how we might lose points, as well as how to gain ranking
