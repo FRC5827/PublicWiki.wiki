@@ -1,4 +1,4 @@
-# Code Purple 2025 REEFSCAPE FRC Season Engineering Notebook
+# Code Purple 2025 REEFSCAPE Engineering Notebook
 
 _Brought to you by the 2025 Chief Technical Officer Isabella "Bella" Warmington._
 
