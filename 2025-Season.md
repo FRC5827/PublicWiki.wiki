@@ -143,7 +143,7 @@ The use of Computer-Aided Design (CAD) is a relatively old strategy for our team
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-2.png" width=50% height=50%>
 
 ***
-## Design Process
+### Design Process including Brainstorming and Prototyping
 
 ### Brainstorming
 
