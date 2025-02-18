@@ -151,13 +151,15 @@ The use of Computer-Aided Design (CAD) is a relatively old strategy for our team
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-2.png" width=50% height=50%>
 
 ### Prototyping
-
+When we set out to prototype our different robot subsystems, we decided to brainstorm ideas for a basic robot while also choosing to follow the RI3D for Reefscape. Drawing inspiration from multiple RI3D groups and team member ideas, we gathered together to discuss which subsystem prototypes RI3D teams used for their robots. We used metrics such as speed (for completing its objective), ease of CAD, build, wiring, coding, and drive, as well as integrability (how easy it is to add to our robot and whether it obstructs other robot subsystems) and adaptability (how easily it can be changed or modified or how it could help with other tasks). After ranking them, we concluded that we would use the star-compliant intake and a conveyor end-effector, also known as Bingus and Sugnib, respectively. Because we chose to follow this ranking process, we streamlined our efforts, saving materials and allowing us to focus on prototypes we believed would succeed. This, in turn, gave us more time to make refinements. Through much trial and error, we were able to refine our CAD models, and our final products became better as a result.
 ***
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250114_005343262.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250114_022432012.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250115_010039279.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250117_022523328.jpg" width=50% height=50%>
 
+### Final Sub-system Designs
+https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250218_021657210.TS.mp4
 ## Sub-Teams
 
 ### Build
@@ -175,12 +177,16 @@ Lead: Logan Schmidt
 
 Pre-Season:
 CAD/Design worked on design skills using a "mini kickoff" with practice sheets and old game videos. CAD also practiced their Fusion skills by CAD-ing the "Swerve bot" for Build.
+Post-Season:
 
 ### Electronics
 Lead: Matthew Warmington
 
 Pre-Season:
 Electronics began with simple wiring lessons and soldering lessons to familiarize the members with the basics of electronics. Electronics also began identifying different FRC components and build a "Board Bot", a hardboard sheet with every electronic component a FRC robot needs. This was later used for "Swerve Bot"
+
+Post-Season:
+
 
 ### Programming
 Leads: Omkar Page & Jayden Hong
@@ -189,6 +195,7 @@ Pre-Season:
 Code worked on the website for our club, as well as gave the new members lessons on the basics of both code and the robot code. They issued a main project at the end of the lessons to refine their skills. Code also worked with electronics to update our Swerve-Drives and begin coding practice with "Swerve-Bot"
 
 Post-Season:
+
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250114_005246865.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-1.png" width=50% height=50%>
 
