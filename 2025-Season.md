@@ -87,6 +87,7 @@ Climb (Want for week 1, must have by week 2)
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/coral%20climb%20ppl.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/climb%20pro%20con.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/final%20coral%20climb.jpg" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250110_030953269.jpg" width=50% height=50%>
 
 ***
 
@@ -94,15 +95,42 @@ Climb (Want for week 1, must have by week 2)
 Going into the build season and the start of the robot designing process we
 designated some goals to focus on during the process to ensure that our robot
 met the standards we aimed for this season as well as priorities discussed earlier.
-In order to visualize these priorities we created a list with all these goals all with
-equal importance.
+In order to visualize these priorities, we created a list with all these goals ordered from first to design, and last to be designed.
 
-* 
-* 
-* 
-* 
+General:
+* Speed (approx. 11 second cycle time)
+* Stable (Low centre of gravity with no tipping)
+* Robust (Needs to take hits)
 
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250110_030953269.jpg" width=50% height=50%>
+Manipulate abilities
+* Able to reach L2, L3, L4
+* Simple to code
+* Needs to allow room for climber
+* Allow for wiring of the end effector
+
+Coral End Effector:
+* Direct control of the Coral
+* Fast (Drops in <.5 seconds)
+* Score with bumpers against Reef
+
+Intake
+* Pick up off the ground
+* Large effective intake area (+- 6 inches)
+* <3 second from Coral contact to driving away.
+* Transition must be smooth to end effector
+* Remove Coral against Coral Station
+
+Climber
+* Able to achieve DEEP climb
+* Large effective capture range
+* Robot stays up when disabled
+* Align + capture 10 seconds
+* Climb 5 seconds
+* Protect sensitive areas
+
+Algae
+* Needs to be able to remove algae in >2 seconds
+
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Design%20yap.jpg" width=50% height=50%>
 
 ### CAD
