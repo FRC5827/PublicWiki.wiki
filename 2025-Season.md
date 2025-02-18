@@ -158,8 +158,20 @@ When we set out to prototype our different robot subsystems, we decided to brain
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250115_010039279.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250117_022523328.jpg" width=50% height=50%>
 
-### Final Sub-system Designs
-https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250218_021657210.TS.mp4
+### Sub-Systems for _Jacques Roo-steau_
+
+## Design Sub-systems
+
+***
+
+## Electronics Sub-systems
+
+***
+
+## Programming Sub-systems
+
+***
+
 ## Sub-Teams
 
 ### Build
