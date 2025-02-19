@@ -12,7 +12,7 @@ Code Purple, Team 5827, is a veteran team founded in 2016. Our members and mento
 ## Meet The Robot!
 Presenting our 2025 bot: _**Jacques Roo-Steau**_
 
-(INSERT FINAL BOT PIC & CAD)
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/1000030689.png" width=75% height=75%>
 
 ***
 
