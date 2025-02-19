@@ -140,7 +140,7 @@ The use of Computer-Aided Design (CAD) is a relatively old strategy for our team
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250114_024010463.jpg" width=50% height=50%>
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/PXL_20250114_024013826.jpg" width=50% height=50%>
-<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-2.png" width=50% height=50%>
+
 
 ***
 
@@ -167,6 +167,7 @@ When we set out to prototype our different robot subsystems, we decided to brain
 ***
 
 ## Sub-Systems for _Jacques Roo-steau_
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-2.png" width=50% height=50%>
 
 ### Design Sub-systems
 
