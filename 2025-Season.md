@@ -168,6 +168,7 @@ When we set out to prototype our different robot subsystems, we decided to brain
 
 ## Sub-Systems for _Jacques Roo-steau_
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-2.png" width=50% height=50%>
+<img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/IMG_20250220_165058.png" width=50% height=50%>
 
 ### Design Sub-systems
 
