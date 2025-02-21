@@ -19,7 +19,7 @@ Our robot is named after the famous French oceanographer; **Jacques Cousteau**. 
 * Co-invented the Aqua-Lung, the first self-contained underwater breathing apparatus (SCUBA).
 * Invented a decompression chamber for simulated dives.
 * Invented equipment for undersea television.
-* Produced over 120 documentaries, including The Silent World.
+* Produced over 120 documentaries, including _The Silent World._
 * Promoted environmental activism and marine conservation.
 * Raised global awareness about the fragile state of the oceans.
 
