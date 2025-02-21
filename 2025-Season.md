@@ -14,6 +14,15 @@ Presenting our 2025 bot: _**Jacques Roo-Steau**_
 
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/1000030689.png" width=75% height=75%>
 
+
+Our robot is named after the famous French oceanographer; **Jacques Cousteau**. Cousteau is famous for his contributions to marine science, conservation, and underwater exploration. Some notable achievements of his include:
+* Co-invented the Aqua-Lung, the first self-contained underwater breathing apparatus (SCUBA).
+* Invented a decompression chamber for simulated dives.
+* Invented equipment for undersea television.
+* Produced over 120 documentaries, including The Silent World.
+* Promoted environmental activism and marine conservation.
+* Raised global awareness about the fragile state of the oceans.
+
 ***
 
 
