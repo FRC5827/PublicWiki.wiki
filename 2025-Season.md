@@ -182,7 +182,7 @@ When we set out to prototype our different robot subsystems, we decided to brain
 ### Design Sub-systems
 
 **Intake**
-
+_Designed by: Logan Schmidt and Vaughn Morton (Prototype)_
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/Ground%20Intake%20Assembly%20v40.jpg" width=50% height=50%>
 
 Our “intake” is defined as the mechanism which allows us to translate coral in both the horizontal and vertical directions from the floor. This decision was made with strategy in mind. Understanding that much of the coral would be dispersed amongst the field, we believed that it was tantamount to having the ability to pick up coral from the ground. The intake also doubles as the scoring mechanism for algae into the processor.
@@ -190,32 +190,32 @@ Our “intake” is defined as the mechanism which allows us to translate coral 
 The design of the intake is one that utilizes compliant AndyMark stars to center and orient the coral in a known position every time, the use compliant wheels allow for more contact with the coral. The mechanism is designed with 2 identical but mirrored halves each with a NEO motor for drive. A combination of custom and COTS pulleys was used to achieve the necessary gear ratios. The use of 3D-printed “backbenders” keeps the belt tensioned and straight.
 
 **4-Bar**
-
+_Designed by: Vaughn Morton_
 The “4-bar” refers to the mechanism that translates the intake from inside the frame perimeter to the outside to pick up coral.
 The design of the 4-bar was to minimize space using 1 Kraken motor and a 90-degree MaxPlanetary gearbox. The exact shape of the bars was designed around space constraints with both the bumpers and the swerve drive. The use of tools like MATLAB allowed for easy solutions to complex geometry questions that arose with the mechanism.
 
 **End Effector**
-
+_Designed by: Rocco Beto and Kaylee Young (Connections)_
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/End-Eff_%2B_Carriage_Assy_2025-Feb-21_12-14-30AM-000_CustomizedView11844358708.jpg" width=50% height=50%>
 
 The “end effector” refers to what manipulates and scores the coral onto the reef. The use of a passthrough design from the intake was key to strategy, understanding that having scoring and pickup on opposite sides of the robot decreases cycle time was a main priority. Given that the pre-placed algae and scoring positions were so close, the decision was made to place a separate mechanism onto the end effector to remove algae
 The design of the mechanism revolved around the placement of each shaft to carefully align the coral to score at exactly 35 degrees relative to the reef. The mechanism itself was also designed to attach onto the elevator to easily translate vertically. The use of brushless motors also decreases electrical and communication constraints, but also weight. The added mechanism for removal of algae was also designed to save weight and complexity using servos.
 
 **Elevator**
-
+_Designed by: Mitchell Hickey and Logan Schmidt_
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/Elevator%20and%20End-Effector%20v39.jpg" width=50% height=50%>
 
 The “elevator” refers to the mechanism that translates the end effector vertically.
 The design was informed by strategic and geometric constraints of the carriage's travel, but also available COTS resources. The use of COTS bearing blocks allowed for much of the design effort on squeezing every bit of performance out of the elevator. The mechanism is driven by 2 Kraken motors for speed and control over the scoring positions.
 
 **Climber**
-
+_Designed by: Vaughn Morton_
 The “climber” refers to the mechanism that is responsible for both capturing the cage and translating the cage vertically and horizontally to achieve lift of the robot.
 
 Much of the design of the mechanism was driven by weight and complexity constraints, given the intense nature of the game, the climber was intentionally left for last, as mechanisms began to pile up, decisions were made to keep the design simple. Using both a constant force spring, and simple polycarbonate pieces the capture of the cage is done passively. The movement of the cage is controlled by a winch placed towards the elevator of the robot; pulleys allow for flexible placement of the winch to allow for electrical wiring.
 
 **Drive base**
-
+_Designed by: Matthew Mansour_
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/Drive_Base_Alt_MODEL_2025-Feb-21_12-25-31AM-000_CustomizedView47596793622.jpg" width=50% height=50%>
 
 The “drive base” refers to the chassis and drivetrain. 
