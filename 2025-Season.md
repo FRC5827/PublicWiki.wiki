@@ -283,6 +283,3 @@ Post-Season:
 <img src="https://github.com/FRC5827/PublicWiki/blob/main/Images/image-1.png" width=50% height=50%>
 
 ***
-
-## Pit Setup
-[Competition Packing Checklist](https://lwsd-my.sharepoint.com/:w:/g/personal/1041960_lwsd_org/EfNNWdEbAIhEpL5eaj6NtxIBc4mn4-3wYfXxxjqrCg3WqA?e=xfTxNp)
